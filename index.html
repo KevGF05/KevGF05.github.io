@@ -23,6 +23,8 @@
         <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
         <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></symbol>
         <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+        <symbol id="i-smartphone" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+        <symbol id="i-server" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></symbol>
         <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
         <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
         <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
@@ -80,6 +82,28 @@
                     </ul>
                 </div>
                 <div class="skill-card reveal">
+                    <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-smartphone"/></svg></span>
+                    <h3>Desarrollo Móvil</h3>
+                    <ul class="tags">
+                        <li>Kotlin</li>
+                        <li>Android</li>
+                        <li>Swift</li>
+                        <li>SwiftUI</li>
+                        <li>iOS</li>
+                    </ul>
+                </div>
+                <div class="skill-card reveal">
+                    <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-server"/></svg></span>
+                    <h3>Backend y APIs</h3>
+                    <ul class="tags">
+                        <li>Java</li>
+                        <li>Spring Boot</li>
+                        <li>API REST</li>
+                        <li>PostgreSQL</li>
+                        <li>Docker</li>
+                    </ul>
+                </div>
+                <div class="skill-card reveal">
                     <span class="skill-icon"><svg class="icon" aria-hidden="true"><use href="#i-headphones"/></svg></span>
                     <h3>Soporte Técnico</h3>
                     <ul class="tags">
@@ -96,6 +120,9 @@
                         <li>Jira</li>
                         <li>Grafana</li>
                         <li>Zendesk</li>
+                        <li>Android Studio</li>
+                        <li>Xcode</li>
+                        <li>Postman</li>
                     </ul>
                 </div>
             </div>
@@ -168,20 +195,24 @@
             <div class="projects-container">
                 <article class="project-card reveal" tabindex="0" data-vertical
                     data-images="img/appmunicipal/01-inicio.jpg,img/appmunicipal/02-reporte.jpg,img/appmunicipal/03-mapa.jpg,img/appmunicipal/04-seguimiento.jpg,img/appmunicipal/05-mis-reportes.jpg,img/appmunicipal/06-admin-dashboard.jpg,img/appmunicipal/07-admin-tickets.jpg,img/appmunicipal/08-admin-detalle.jpg,img/appmunicipal/09-tecnico-dashboard.jpg,img/appmunicipal/10-tecnico-historial.jpg"
-                    data-captions="Pantalla de inicio|Crear un reporte anónimo|Selección de ubicación en Google Maps|Seguimiento con el código del reporte|Reportes enviados desde el teléfono|Dashboard del administrador|Tickets filtrados por estado|Detalle del ticket con fotos inicial y final|Dashboard del técnico|Historial de trabajos del técnico">
+                    data-captions="Pantalla de inicio|Crear un reporte anónimo|Selección de ubicación en el mapa|Seguimiento con el código del reporte|Reportes enviados desde el teléfono|Dashboard del administrador|Tickets filtrados por estado|Detalle del ticket con fotos inicial y final|Dashboard del técnico|Historial de trabajos del técnico">
                     <div class="project-img">
                         <img src="img/appmunicipal/portada.jpg" alt="Tres pantallas de App Municipal: inicio, mapa y lista de tickets" loading="lazy">
                         <span class="gallery-hint"><svg class="icon" aria-hidden="true"><use href="#i-images"/></svg> 10 capturas</span>
                     </div>
                     <div class="project-info">
                         <h3>App Municipal de Reportes Viales</h3>
-                        <p>Aplicación Android para que los ciudadanos reporten problemas viales de forma anónima, con ubicación en Google Maps y fotografía. Cada reporte se convierte en un ticket: el administrador lo aprueba y lo asigna a un técnico, que lo cierra con foto y comentario finales. El ciudadano da seguimiento con un código.</p>
+                        <p>Aplicación móvil nativa para Android (Kotlin) e iOS (SwiftUI) para que los ciudadanos reporten problemas viales de forma anónima, con ubicación en el mapa (Google Maps / Apple Maps) y fotografía. Cada reporte se convierte en un ticket: el administrador lo aprueba y lo asigna a un técnico, que lo cierra con foto y comentario finales. El ciudadano da seguimiento con un código y recibe avisos del estado. Ambas apps comparten una API REST en Spring Boot desplegada en Render con Docker, con base de datos PostgreSQL y fotos en Supabase.</p>
                         <div class="project-tech">
                             <span>Kotlin</span>
                             <span>Android</span>
+                            <span>Swift</span>
+                            <span>SwiftUI</span>
+                            <span>iOS</span>
                             <span>Spring Boot</span>
                             <span>API REST</span>
-                            <span>MySQL</span>
+                            <span>PostgreSQL</span>
+                            <span>Docker</span>
                         </div>
                         <div class="project-links">
                             <a href="https://github.com/KevGF05/AppMunicipal" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg> Código</a>
